@@ -1,4 +1,4 @@
-# python
+# Python
 *.py[cod]
 *.so
 *.egg
@@ -6,10 +6,46 @@
 .idea
 dist
 build
+__pycache__/
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv
+ENV/
+env.bak/
+venv.bak/
 
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+.hypothesis/
+.tox/
+.nox/
 
+# Claude
+.claude/*
+
+# Project specific
 results
 tmp
 checkpoints
 !src/utils/nms.so
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build artifacts
+*.log
+*.pid
+*.seed
+*.pid.lock
 
